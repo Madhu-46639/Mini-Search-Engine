@@ -1,0 +1,2 @@
+Machine learning and artificial intelligence are trending technologies.
+Python is widely used in AI.
